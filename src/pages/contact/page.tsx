@@ -36,7 +36,7 @@ export default function ContactPage() {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://readdy.ai/api/search-image?query=Diverse%20community%20members%20connecting%20and%20communicating%2C%20Black%20families%20and%20youth%20engaging%20in%20meaningful%20conversation%2C%20warm%20welcoming%20atmosphere%2C%20professional%20office%20setting%20with%20natural%20light%2C%20modern%20inclusive%20environment%2C%20people%20helping%20people%2C%20community%20support%20center&width=1920&height=1080&seq=contact-hero-yafoam&orientation=landscape')`,
+            backgroundImage: `url('https://images.pexels.com/photos/9705878/pexels-photo-9705878.jpeg?auto=compress&cs=tinysrgb&w=1600')`,
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>

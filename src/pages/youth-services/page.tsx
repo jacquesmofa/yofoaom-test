@@ -11,12 +11,12 @@ export default function YouthServicesPage() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
   const galleryImages = [
-    'https://readdy.ai/api/search-image?query=youth%20participating%20in%20leadership%20workshop%20with%20facilitator%20showing%20engagement%20and%20learning&width=600&height=400&seq=youth-gallery-1&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=diverse%20teenagers%20working%20together%20on%20creative%20art%20project%20showing%20collaboration%20and%20expression&width=600&height=400&seq=youth-gallery-2&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=young%20people%20volunteering%20in%20community%20garden%20showing%20service%20and%20environmental%20stewardship&width=600&height=400&seq=youth-gallery-3&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=youth%20presenting%20at%20public%20speaking%20event%20showing%20confidence%20and%20empowerment&width=600&height=400&seq=youth-gallery-4&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=teenagers%20in%20sports%20activity%20showing%20teamwork%20physical%20wellness%20and%20fun&width=600&height=400&seq=youth-gallery-5&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=youth%20in%20digital%20media%20lab%20creating%20content%20showing%20technology%20skills%20and%20innovation&width=600&height=400&seq=youth-gallery-6&orientation=landscape'
+    'https://images.pexels.com/photos/10505795/pexels-photo-10505795.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/8107772/pexels-photo-8107772.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/5711033/pexels-photo-5711033.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/9705878/pexels-photo-9705878.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/8033972/pexels-photo-8033972.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/6950752/pexels-photo-6950752.jpeg?auto=compress&cs=tinysrgb&w=1600'
   ];
 
   const openLightbox = (index: number) => {
@@ -43,7 +43,7 @@ export default function YouthServicesPage() {
         <div 
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://readdy.ai/api/search-image?query=empowered%20diverse%20Black%20youth%20celebrating%20success%20and%20achievement%20together%20with%20raised%20hands%20showing%20confidence%20joy%20and%20determination%20in%20bright%20modern%20youth%20center%20with%20inspirational%20atmosphere&width=1920&height=800&seq=youth-hero-1&orientation=landscape')`
+            backgroundImage: `url('https://images.pexels.com/photos/9706154/pexels-photo-9706154.jpeg?auto=compress&cs=tinysrgb&w=1600')`
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>
@@ -101,7 +101,7 @@ export default function YouthServicesPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://readdy.ai/api/search-image?query=diverse%20youth%20in%20supportive%20mental%20health%20counseling%20group%20session%20with%20therapist%20showing%20emotional%20wellness%20healing%20and%20peer%20support%20in%20comfortable%20safe%20space&width=800&height=600&seq=youth-mental-1&orientation=landscape"
+                src="https://images.pexels.com/photos/5711177/pexels-photo-5711177.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="Mental Health Support"
                 className="w-full h-full object-cover object-top"
               />
@@ -116,7 +116,7 @@ export default function YouthServicesPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://readdy.ai/api/search-image?query=caring%20mentor%20working%20with%20at-risk%20youth%20showing%20guidance%20hope%20and%20positive%20transformation%20in%20supportive%20community%20environment%20with%20warm%20lighting&width=800&height=600&seq=youth-atrisk-1&orientation=landscape"
+                src="https://images.pexels.com/photos/9518021/pexels-photo-9518021.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="At-Risk Youth Support"
                 className="w-full h-full object-cover object-top"
               />
@@ -227,7 +227,7 @@ export default function YouthServicesPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://readdy.ai/api/search-image?query=diverse%20youth%20sitting%20in%20circle%20during%20empowerment%20workshop%20showing%20engagement%20connection%20and%20community%20building%20in%20bright%20welcoming%20space&width=800&height=600&seq=youth-circles-1&orientation=landscape"
+                src="https://images.pexels.com/photos/5711382/pexels-photo-5711382.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="Youth Empowerment Circles"
                 className="w-full h-full object-cover object-top"
               />

@@ -13,7 +13,7 @@ export default function ImpactSection() {
       <div className="grid md:grid-cols-2 gap-8 mb-10">
         <div className="relative rounded-2xl overflow-hidden h-96">
           <img 
-            src="https://readdy.ai/api/search-image?query=Successful%20Black%20youth%20graduates%20celebrating%20program%20completion%20with%20certificates%20and%20diplomas%2C%20diverse%20group%20of%20teenagers%20in%20achievement%20ceremony%2C%20joyful%20proud%20moment%2C%20community%20center%20setting%2C%20high%20quality%20photography&width=800&height=600&seq=yafoam-impact-graduates&orientation=landscape"
+            src="https://images.pexels.com/photos/6190867/pexels-photo-6190867.jpeg?auto=compress&cs=tinysrgb&w=1600"
             alt="Program graduates celebrating"
             className="w-full h-full object-cover"
           />
@@ -26,7 +26,7 @@ export default function ImpactSection() {
 
         <div className="relative rounded-2xl overflow-hidden h-96">
           <img 
-            src="https://readdy.ai/api/search-image?query=Black%20families%20receiving%20community%20support%20services%2C%20diverse%20families%20with%20children%20at%20community%20resource%20center%2C%20warm%20welcoming%20environment%2C%20professional%20staff%20helping%20families%2C%20high%20quality%20photography&width=800&height=600&seq=yafoam-impact-families&orientation=landscape"
+            src="https://images.pexels.com/photos/9706156/pexels-photo-9706156.jpeg?auto=compress&cs=tinysrgb&w=1600"
             alt="Families receiving support"
             className="w-full h-full object-cover"
           />

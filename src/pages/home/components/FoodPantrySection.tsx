@@ -33,7 +33,7 @@ export default function FoodPantrySection() {
         <div className="relative grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <span className="inline-flex items-center gap-2 rounded-full border border-gold/50 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-gold">
-              <i className="ri-restaurant-2-line" aria-hidden="true" /> Community Food Pantry · For donors &amp; partners
+              <i className="ri-restaurant-2-line" aria-hidden="true" /> Mission Pantry · For donors &amp; partners
             </span>
             <h2 id="pantry-title" className="mt-6 font-display text-4xl md:text-5xl font-bold leading-tight">
               Full plates. Strong families. <span className="text-peach italic">Brighter futures.</span>

@@ -19,3 +19,7 @@
 
 ## Still to confirm
 - Home page figures: "5,000+ youth served" and "800+ families supported annually". Removed from Google texts on 11 Nov; still visible on the home page. Confirm or remove.
+
+## Programs and photos (3 Dec 2026)
+- Program names in YAFOAM's "mission" style: Mission Pantry (was Community Food Pantry), Mission Spark Youth Initiative (was the placeholder name "Fill-in-the-Blank Empowerment Initiative"), Mission Mind Youth Mental Health Initiative, Mission Mosaic Nights (cultural events), plus two new: HerMission (women's empowerment and enterprise) and Generations on a Mission (seniors and youth). Kept: Guiding Stars Mentorship, FreshStart Integration, Leadership Labs, Mindful Nutrition, Summer Horizons, Family Harmony. Confirm leads and schedules for the new ones.
+- 56 AI placeholder pictures replaced with free Pexels photos in North American settings. ❓ Still AI: the leadership portraits on About (`member.image`): send real photos.

@@ -13,7 +13,7 @@ export default function AboutPage() {
         <div 
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://readdy.ai/api/search-image?query=diverse%20group%20of%20young%20Black%20people%20and%20families%20standing%20together%20in%20unity%20with%20warm%20smiles%20showing%20hope%20and%20empowerment%20in%20a%20bright%20outdoor%20community%20setting%20with%20natural%20lighting%20and%20inclusive%20atmosphere%20representing%20multicultural%20harmony%20and%20social%20support&width=1920&height=800&seq=about-hero-1&orientation=landscape')`
+            backgroundImage: `url('https://images.pexels.com/photos/6189929/pexels-photo-6189929.jpeg?auto=compress&cs=tinysrgb&w=1600')`
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>
@@ -53,7 +53,7 @@ export default function AboutPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://readdy.ai/api/search-image?query=compassionate%20youth%20mentors%20working%20with%20diverse%20young%20people%20in%20a%20modern%20community%20center%20showing%20guidance%20support%20and%20empowerment%20with%20warm%20natural%20lighting%20and%20professional%20nonprofit%20atmosphere&width=800&height=600&seq=about-mission-1&orientation=landscape"
+                src="https://images.pexels.com/photos/9518015/pexels-photo-9518015.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="YAFOAM Mission"
                 className="w-full h-full object-cover object-top"
               />
@@ -202,7 +202,7 @@ export default function AboutPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://readdy.ai/api/search-image?query=diverse%20Black%20youth%20and%20families%20celebrating%20together%20in%20a%20community%20gathering%20showing%20joy%20empowerment%20and%20cultural%20pride%20with%20vibrant%20colors%20and%20inclusive%20atmosphere%20representing%20racial%20equity%20and%20social%20justice&width=800&height=600&seq=about-equity-1&orientation=landscape"
+                src="https://images.pexels.com/photos/6190867/pexels-photo-6190867.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="Racial Equity"
                 className="w-full h-full object-cover object-top"
               />
@@ -292,7 +292,7 @@ export default function AboutPage() {
               </div>
               <div className="relative h-80 rounded-xl overflow-hidden">
                 <img 
-                  src="https://readdy.ai/api/search-image?query=professional%20business%20partnership%20handshake%20between%20diverse%20community%20leaders%20and%20educators%20in%20modern%20office%20setting%20showing%20collaboration%20innovation%20and%20social%20impact%20with%20natural%20lighting&width=700&height=500&seq=about-partnership-1&orientation=landscape"
+                  src="https://images.pexels.com/photos/9706156/pexels-photo-9706156.jpeg?auto=compress&cs=tinysrgb&w=1600"
                   alt="Strategic Partnerships"
                   className="w-full h-full object-cover object-top"
                 />

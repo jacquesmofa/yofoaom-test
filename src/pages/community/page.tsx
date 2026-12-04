@@ -22,7 +22,7 @@ export default function CommunityPage() {
         <div 
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://readdy.ai/api/search-image?query=diverse%20Black%20community%20members%20volunteers%20and%20organizations%20working%20together%20in%20outdoor%20community%20event%20showing%20collaboration%20partnership%20unity%20and%20social%20impact%20with%20vibrant%20atmosphere&width=1920&height=800&seq=community-hero-1&orientation=landscape')`
+            backgroundImage: `url('https://images.pexels.com/photos/9705878/pexels-photo-9705878.jpeg?auto=compress&cs=tinysrgb&w=1600')`
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>
@@ -111,7 +111,7 @@ export default function CommunityPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://readdy.ai/api/search-image?query=diverse%20community%20members%20and%20youth%20standing%20together%20in%20unity%20showing%20strength%20resilience%20and%20hope%20in%20safe%20neighborhood%20environment%20with%20determination%20and%20positive%20atmosphere&width=800&height=600&seq=community-safe-1&orientation=landscape"
+                src="https://images.pexels.com/photos/9706154/pexels-photo-9706154.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="Community Safe Zones"
                 className="w-full h-full object-cover object-top"
               />
@@ -126,7 +126,7 @@ export default function CommunityPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://readdy.ai/api/search-image?query=diverse%20volunteers%20working%20together%20in%20community%20service%20project%20showing%20teamwork%20dedication%20and%20social%20impact%20with%20smiles%20and%20positive%20energy&width=800&height=600&seq=community-volunteer-1&orientation=landscape"
+                src="https://images.pexels.com/photos/6190866/pexels-photo-6190866.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="Volunteer Program"
                 className="w-full h-full object-cover object-top"
               />

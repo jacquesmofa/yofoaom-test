@@ -12,19 +12,19 @@ export default function ProgramsPage() {
       title: 'Leadership Labs',
       description: 'Intensive leadership development program equipping youth with critical thinking, public speaking, and project management skills.',
       icon: 'ri-lightbulb-flash-line',
-      image: 'Black youth in leadership workshop, confident young people presenting ideas, collaborative learning environment'
+      image: 'https://images.pexels.com/photos/13908963/pexels-photo-13908963.jpeg?auto=compress&cs=tinysrgb&w=1600'
     },
     {
       title: 'Skills Training & Creativity Club',
       description: 'Hands-on workshops in digital media, arts, music production, coding, and creative expression.',
       icon: 'ri-palette-line',
-      image: 'diverse youth in creative digital media lab, learning technology skills, artistic expression'
+      image: 'https://images.pexels.com/photos/9433170/pexels-photo-9433170.jpeg?auto=compress&cs=tinysrgb&w=1600'
     },
     {
       title: 'Youth Wellness Sessions',
       description: 'Mental health support, mindfulness practices, and wellness circles providing safe spaces for emotional growth.',
       icon: 'ri-heart-pulse-line',
-      image: 'Black youth in supportive mental health group session, wellness and mindfulness activities'
+      image: 'https://images.pexels.com/photos/5711033/pexels-photo-5711033.jpeg?auto=compress&cs=tinysrgb&w=1600'
     }
   ];
 
@@ -33,59 +33,71 @@ export default function ProgramsPage() {
       title: 'Parent Support Group',
       description: 'Regular meetings providing parenting strategies, peer support, and resources for family challenges.',
       icon: 'ri-parent-line',
-      image: 'diverse parents in supportive group discussion, family counseling session'
+      image: 'https://images.pexels.com/photos/5711177/pexels-photo-5711177.jpeg?auto=compress&cs=tinysrgb&w=1600'
     },
     {
       title: 'Family Counseling & Crisis Support',
       description: 'Professional counseling services for families facing challenges, conflicts, or crisis situations.',
       icon: 'ri-heart-line',
-      image: 'family counseling session with professional therapist, supportive environment'
+      image: 'https://images.pexels.com/photos/5711382/pexels-photo-5711382.jpeg?auto=compress&cs=tinysrgb&w=1600'
     },
     {
       title: 'Newcomer Family Settlement Support',
       description: 'Comprehensive support for immigrant families including language assistance, housing, employment, and cultural integration.',
       icon: 'ri-global-line',
-      image: 'immigrant families receiving settlement support, welcoming integration services'
+      image: 'https://images.pexels.com/photos/4933830/pexels-photo-4933830.jpeg?auto=compress&cs=tinysrgb&w=1600'
     }
   ];
 
   const communityPrograms = [
     {
+      title: 'HerMission',
+      description: 'Women\u2019s empowerment and enterprise: confidence, career and small-business skills, women in tech, and a circle of support.',
+      icon: 'ri-women-line',
+      image: 'https://images.pexels.com/photos/6189929/pexels-photo-6189929.jpeg?auto=compress&cs=tinysrgb&w=1600'
+    },
+    {
+      title: 'Generations on a Mission',
+      description: 'Seniors and youth together: tech help, stories, shared meals and friendship that bridge the generations.',
+      icon: 'ri-group-line',
+      image: 'https://images.pexels.com/photos/9706156/pexels-photo-9706156.jpeg?auto=compress&cs=tinysrgb&w=1600'
+    },
+    {
       title: 'Volunteer Programs',
       description: 'Diverse volunteer opportunities including mentorship, tutoring, event support, and community outreach.',
       icon: 'ri-hand-heart-line',
-      image: 'volunteers working with youth in community center, mentorship and support'
+      image: 'https://images.pexels.com/photos/9518021/pexels-photo-9518021.jpeg?auto=compress&cs=tinysrgb&w=1600'
     },
     {
-      title: 'Cultural & Community Events',
-      description: 'Celebrations, workshops, and gatherings that honor diversity and strengthen community bonds.',
+      title: 'Mission Mosaic Nights',
+      description: 'Cultural celebrations, music and food nights that honour every culture in our community and strengthen neighbourly bonds.',
       icon: 'ri-calendar-event-line',
-      image: 'diverse community celebration event, cultural festival with families'
+      image: 'https://images.pexels.com/photos/6189929/pexels-photo-6189929.jpeg?auto=compress&cs=tinysrgb&w=1600'
     },
     {
       title: 'Faith & Mentorship Platform',
       description: 'Connecting youth with mentors through faith-based and secular mentorship programs.',
       icon: 'ri-user-heart-line',
-      image: 'mentor and youth in meaningful conversation, guidance and support'
+      image: 'https://images.pexels.com/photos/9518255/pexels-photo-9518255.jpeg?auto=compress&cs=tinysrgb&w=1600'
     }
   ];
 
   const specializedPrograms = [
     {
-      id: 'fill-in-blank',
-      title: 'Fill-in-the-Blank Empowerment Initiative',
+      id: 'mission-spark',
+      title: 'Mission Spark Youth Initiative',
       description: 'Fostering wisdom, creativity, capacity, and knowledge to build resilience in youth.',
       fullDescription: 'Through innovative programs and mentorship, we empower youth to cultivate wisdom, embracing critical thinking and informed decision-making. Our commitment to nurturing creativity allows young minds to explore and express themselves freely, fostering innovation and self-discovery.',
-      image: 'Empowered Black youth engaged in creative learning activities, developing wisdom and knowledge, bright educational setting',
+      image: 'https://images.pexels.com/photos/10506378/pexels-photo-10506378.jpeg?auto=compress&cs=tinysrgb&w=1600',
       icon: 'ri-lightbulb-flash-line',
     },
     {
       id: 'mental-health',
-      title: 'Youth Mental Health Empowerment Initiative',
+      title: 'Mission Mind Youth Mental Health Initiative',
       subtitle: 'Nurturing Minds, Breaking Stigmas',
       description: 'Creating compassionate spaces for young individuals, fostering mental well-being and resilience.',
       fullDescription: 'Through awareness campaigns, educational programs, and stigma-breaking initiatives, we empower young minds to prioritize their mental health. We offer accessible and inclusive mental health services, including counseling, support groups, and innovative interventions.',
-      image: 'Black youth in supportive mental health counseling session, compassionate therapist listening, safe welcoming space',
+      image: 'https://images.pexels.com/photos/5710951/pexels-photo-5710951.jpeg?auto=compress&cs=tinysrgb&w=1600',
       icon: 'ri-heart-pulse-line',
     },
     {
@@ -94,7 +106,7 @@ export default function ProgramsPage() {
       subtitle: 'Cultivating Healthy Habits for Life',
       description: 'Empowering young individuals with knowledge and practices for maintaining optimal personal hygiene.',
       fullDescription: 'Through educational programs, workshops, and community outreach, we raise awareness about the importance of personal hygiene among youth. We provide practical guidance on daily hygiene routines, emphasizing cleanliness in preventing illnesses.',
-      image: 'Black youth learning about personal hygiene and wellness, educational workshop setting, healthy habits',
+      image: 'https://images.pexels.com/photos/20488467/pexels-photo-20488467.jpeg?auto=compress&cs=tinysrgb&w=1600',
       icon: 'ri-hand-sanitizer-line',
     },
     {
@@ -103,7 +115,7 @@ export default function ProgramsPage() {
       subtitle: 'Breaking the Cycle, Building a Safer Future',
       description: 'Addressing root causes of gun and gang violence while fostering community resilience.',
       fullDescription: 'Through targeted educational programs, mentorship initiatives, and community outreach, we interrupt the cycle of violence by equipping youth with essential life skills, conflict resolution techniques, and opportunities for personal growth.',
-      image: 'Black youth engaged in positive community activities, conflict resolution workshop, mentorship program',
+      image: 'https://images.pexels.com/photos/9518015/pexels-photo-9518015.jpeg?auto=compress&cs=tinysrgb&w=1600',
       icon: 'ri-shield-check-line',
     },
     {
@@ -112,7 +124,7 @@ export default function ProgramsPage() {
       subtitle: 'Empowering Newcomers, Fostering Inclusive Communities',
       description: 'Supporting newcomers in their journey towards successful settlement and integration.',
       fullDescription: 'Through culturally sensitive programs, language assistance, and community engagement, we create an inclusive environment that welcomes newcomers. We facilitate practical guidance on essential services, housing, education, and employment.',
-      image: 'Black immigrant families settling into new community, welcoming integration program, multicultural support',
+      image: 'https://images.pexels.com/photos/6190867/pexels-photo-6190867.jpeg?auto=compress&cs=tinysrgb&w=1600',
       icon: 'ri-global-line',
     },
     {
@@ -121,7 +133,7 @@ export default function ProgramsPage() {
       subtitle: 'Nourishing Minds for Optimal Brain Health',
       description: 'Promoting healthy food choices that support optimal brain health and cognitive function.',
       fullDescription: 'Through educational campaigns, workshops, and community partnerships, we raise awareness about nutrition\'s impact on brain function. Our food pantry is open to support you and your family with nutritious food options.',
-      image: 'Black families learning about healthy nutrition, food pantry with fresh produce, wellness education',
+      image: 'https://images.pexels.com/photos/4262011/pexels-photo-4262011.jpeg?auto=compress&cs=tinysrgb&w=1600',
       icon: 'ri-restaurant-line',
     },
     {
@@ -129,28 +141,28 @@ export default function ProgramsPage() {
       subtitle: 'Fostering Resilience, Inspiring Futures',
       description: 'Intensive support including case management, life skills training, educational support, and pathway planning.',
       icon: 'ri-user-heart-line',
-      image: 'Black mentor working one-on-one with at-risk youth, supportive environment, guidance and hope'
+      image: 'https://images.pexels.com/photos/8550724/pexels-photo-8550724.jpeg?auto=compress&cs=tinysrgb&w=1600'
     },
     {
       title: 'Summer Horizons Youth Program',
       subtitle: 'Empowering Through Camp and Job Experiences',
       description: 'Flagship summer program combining recreational activities, skill development, employment opportunities, and leadership training.',
       icon: 'ri-sun-line',
-      image: 'energetic diverse Black youth in summer camp activities outdoors, joy and teamwork'
+      image: 'https://images.pexels.com/photos/8034588/pexels-photo-8034588.jpeg?auto=compress&cs=tinysrgb&w=1600'
     },
     {
       title: 'Family Harmony Consultation Services',
       subtitle: 'Nurturing Stronger Bonds, Resolving Challenges',
       description: 'Professional family counseling, conflict resolution, parenting support, and relationship strengthening.',
       icon: 'ri-parent-line',
-      image: 'Black family counseling session with professional therapist, communication and healing'
+      image: 'https://images.pexels.com/photos/5711008/pexels-photo-5711008.jpeg?auto=compress&cs=tinysrgb&w=1600'
     },
     {
       title: 'Guiding Stars Mentorship Program',
       subtitle: 'Illuminating Paths through Sibling Tutoring',
       description: 'Big brother/sister mentorship connecting youth with positive role models for academic and personal growth.',
       icon: 'ri-star-line',
-      image: 'older Black youth mentor tutoring younger student, patience and academic support'
+      image: 'https://images.pexels.com/photos/9518025/pexels-photo-9518025.jpeg?auto=compress&cs=tinysrgb&w=1600'
     }
   ];
 
@@ -161,7 +173,7 @@ export default function ProgramsPage() {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://readdy.ai/api/search-image?query=Diverse%20Black%20youth%20participating%20in%20empowerment%20programs%2C%20community%20activities%20and%20workshops%2C%20vibrant%20inclusive%20learning%20environment%2C%20young%20people%20developing%20skills%20and%20building%20resilience%2C%20modern%20community%20center%20with%20natural%20lighting&width=1920&height=1080&seq=programs-hero-yafoam&orientation=landscape')`,
+            backgroundImage: `url('https://images.pexels.com/photos/9706156/pexels-photo-9706156.jpeg?auto=compress&cs=tinysrgb&w=1600')`,
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>
@@ -228,7 +240,7 @@ export default function ProgramsPage() {
                 <div key={index} className="bg-white dark:bg-darkmode-card rounded-2xl shadow-lux overflow-hidden">
                   <div className="relative h-48 overflow-hidden">
                     <img 
-                      src={`https://readdy.ai/api/search-image?query=$%7BencodeURIComponent%28program.image%29%7D&width=600&height=400&seq=youth-prog-${index}&orientation=landscape`}
+                      src={program.image}
                       alt={program.title}
                       className="w-full h-full object-cover object-top"
                     />
@@ -253,7 +265,7 @@ export default function ProgramsPage() {
                 <div key={index} className="bg-white dark:bg-darkmode-card rounded-2xl shadow-lux overflow-hidden">
                   <div className="relative h-48 overflow-hidden">
                     <img 
-                      src={`https://readdy.ai/api/search-image?query=$%7BencodeURIComponent%28program.image%29%7D&width=600&height=400&seq=family-prog-${index}&orientation=landscape`}
+                      src={program.image}
                       alt={program.title}
                       className="w-full h-full object-cover object-top"
                     />
@@ -278,7 +290,7 @@ export default function ProgramsPage() {
                 <div key={index} className="bg-white dark:bg-darkmode-card rounded-2xl shadow-lux overflow-hidden">
                   <div className="relative h-48 overflow-hidden">
                     <img 
-                      src={`https://readdy.ai/api/search-image?query=$%7BencodeURIComponent%28program.image%29%7D&width=600&height=400&seq=community-prog-${index}&orientation=landscape`}
+                      src={program.image}
                       alt={program.title}
                       className="w-full h-full object-cover object-top"
                     />
@@ -312,7 +324,7 @@ export default function ProgramsPage() {
               <div key={index} className="bg-cream dark:bg-darkmode-bg rounded-2xl shadow-lux overflow-hidden hover:shadow-xl transition">
                 <div className="relative h-48 overflow-hidden">
                   <img 
-                    src={`https://readdy.ai/api/search-image?query=$%7BencodeURIComponent%28program.image%29%7D&width=600&height=400&seq=special-prog-${index}&orientation=landscape`}
+                    src={program.image}
                     alt={program.title}
                     className="w-full h-full object-cover object-top"
                   />

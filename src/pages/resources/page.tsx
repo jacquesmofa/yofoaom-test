@@ -18,7 +18,7 @@ export default function ResourcesPage() {
         <div 
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://readdy.ai/api/search-image?query=organized%20resource%20library%20with%20documents%20guides%20and%20educational%20materials%20in%20modern%20bright%20community%20center%20showing%20accessibility%20and%20information%20sharing&width=1920&height=800&seq=resources-hero-1&orientation=landscape')`
+            backgroundImage: `url('https://images.pexels.com/photos/9706154/pexels-photo-9706154.jpeg?auto=compress&cs=tinysrgb&w=1600')`
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>
@@ -58,7 +58,7 @@ export default function ResourcesPage() {
             <div className="bg-cream dark:bg-darkmode-bg p-8 rounded-2xl shadow-lux">
               <div className="relative h-48 rounded-xl overflow-hidden mb-6">
                 <img 
-                  src="https://readdy.ai/api/search-image?query=successful%20Black%20youth%20graduate%20smiling%20confidently%20in%20cap%20and%20gown%20showing%20achievement%20and%20bright%20future&width=700&height=400&seq=success-1&orientation=landscape"
+                  src="https://images.pexels.com/photos/6860495/pexels-photo-6860495.jpeg?auto=compress&cs=tinysrgb&w=1600"
                   alt="Success Story"
                   className="w-full h-full object-cover object-top"
                 />
@@ -75,7 +75,7 @@ export default function ResourcesPage() {
             <div className="bg-cream dark:bg-darkmode-bg p-8 rounded-2xl shadow-lux">
               <div className="relative h-48 rounded-xl overflow-hidden mb-6">
                 <img 
-                  src="https://readdy.ai/api/search-image?query=happy%20immigrant%20family%20celebrating%20new%20beginning%20in%20Canada%20showing%20hope%20integration%20and%20family%20unity&width=700&height=400&seq=success-2&orientation=landscape"
+                  src="https://images.pexels.com/photos/6190866/pexels-photo-6190866.jpeg?auto=compress&cs=tinysrgb&w=1600"
                   alt="Success Story"
                   className="w-full h-full object-cover object-top"
                 />
@@ -92,7 +92,7 @@ export default function ResourcesPage() {
             <div className="bg-cream dark:bg-darkmode-bg p-8 rounded-2xl shadow-lux">
               <div className="relative h-48 rounded-xl overflow-hidden mb-6">
                 <img 
-                  src="https://readdy.ai/api/search-image?query=young%20Black%20entrepreneur%20in%20their%20small%20business%20showing%20success%20confidence%20and%20achievement&width=700&height=400&seq=success-3&orientation=landscape"
+                  src="https://images.pexels.com/photos/36788989/pexels-photo-36788989.jpeg?auto=compress&cs=tinysrgb&w=1600"
                   alt="Success Story"
                   className="w-full h-full object-cover object-top"
                 />
@@ -109,7 +109,7 @@ export default function ResourcesPage() {
             <div className="bg-cream dark:bg-darkmode-bg p-8 rounded-2xl shadow-lux">
               <div className="relative h-48 rounded-xl overflow-hidden mb-6">
                 <img 
-                  src="https://readdy.ai/api/search-image?query=reunited%20family%20smiling%20together%20showing%20healing%20reconciliation%20and%20stronger%20bonds&width=700&height=400&seq=success-4&orientation=landscape"
+                  src="https://images.pexels.com/photos/4933841/pexels-photo-4933841.jpeg?auto=compress&cs=tinysrgb&w=1600"
                   alt="Success Story"
                   className="w-full h-full object-cover object-top"
                 />

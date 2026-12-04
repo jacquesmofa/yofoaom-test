@@ -40,7 +40,7 @@ export default function GetSupportPage() {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://readdy.ai/api/search-image?query=Compassionate%20support%20worker%20helping%20Black%20family%2C%20professional%20counseling%20session%2C%20warm%20welcoming%20environment%2C%20diverse%20community%20members%20receiving%20assistance%2C%20modern%20bright%20office%20with%20natural%20light%2C%20hope%20and%20empowerment%2C%20caring%20professional%20guidance&width=1920&height=1080&seq=support-hero-yafoam&orientation=landscape')`,
+            backgroundImage: `url('https://images.pexels.com/photos/5711033/pexels-photo-5711033.jpeg?auto=compress&cs=tinysrgb&w=1600')`,
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>

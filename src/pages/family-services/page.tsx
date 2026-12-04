@@ -24,7 +24,7 @@ export default function FamilyServicesPage() {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://readdy.ai/api/search-image?query=Happy%20diverse%20Black%20and%20mixed%20race%20multigenerational%20families%20together%20showing%20love%20support%20and%20unity%20in%20warm%20home%20environment%20with%20parents%20children%20and%20grandparents%20celebrating%20family%20bonds%2C%20professional%20photography%20with%20natural%20lighting&width=1920&height=600&seq=family-hero-updated&orientation=landscape')`,
+            backgroundImage: `url('https://images.pexels.com/photos/9705878/pexels-photo-9705878.jpeg?auto=compress&cs=tinysrgb&w=1600')`,
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>
@@ -85,7 +85,7 @@ export default function FamilyServicesPage() {
             </div>
             <div className="relative h-80 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://readdy.ai/api/search-image?query=Welcoming%20diverse%20Black%20and%20immigrant%20newcomer%20families%20being%20greeted%20by%20community%20volunteers%20in%20bright%20multicultural%20community%20center%20showing%20warmth%20inclusion%20and%20cultural%20celebration%2C%20professional%20photography&width=800&height=600&seq=family-newcomer-updated&orientation=landscape"
+                src="https://images.pexels.com/photos/9706154/pexels-photo-9706154.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="FreshStart Newcomer Services"
                 className="w-full h-full object-cover object-top"
               />
@@ -98,7 +98,7 @@ export default function FamilyServicesPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative h-80 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://readdy.ai/api/search-image?query=Black%20family%20in%20counseling%20session%20with%20professional%20Black%20therapist%2C%20parents%20and%20children%20in%20supportive%20conversation%2C%20warm%20comfortable%20office%20showing%20communication%20healing%20and%20relationship%20strengthening%2C%20natural%20lighting&width=800&height=600&seq=family-harmony-updated&orientation=landscape"
+                src="https://images.pexels.com/photos/5711177/pexels-photo-5711177.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="Family Harmony Consultations"
                 className="w-full h-full object-cover object-top"
               />
@@ -180,7 +180,7 @@ export default function FamilyServicesPage() {
             </div>
             <div className="relative h-80 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://readdy.ai/api/search-image?query=Older%20Black%20youth%20mentor%20tutoring%20younger%20Black%20student%20in%20library%20setting%20showing%20patience%20guidance%20academic%20support%20with%20books%20learning%20materials%20and%20warm%20encouraging%20atmosphere%2C%20professional%20photography&width=800&height=600&seq=family-mentor-updated&orientation=landscape"
+                src="https://images.pexels.com/photos/8550724/pexels-photo-8550724.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="Guiding Stars Mentorship"
                 className="w-full h-full object-cover object-top"
               />
@@ -193,7 +193,7 @@ export default function FamilyServicesPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative h-80 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://readdy.ai/api/search-image?query=Diverse%20Black%20families%20and%20youth%20learning%20healthy%20cooking%20together%20in%20modern%20community%20kitchen%20with%20fresh%20colorful%20vegetables%20nutritious%20ingredients%20and%20professional%20chef%20instructor%2C%20bright%20natural%20lighting&width=800&height=600&seq=family-nutrition-updated&orientation=landscape"
+                src="https://images.pexels.com/photos/4261994/pexels-photo-4261994.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="Mindful Nutrition Initiative"
                 className="w-full h-full object-cover object-top"
               />

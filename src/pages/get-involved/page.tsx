@@ -17,7 +17,7 @@ export default function GetInvolvedPage() {
         <div 
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://readdy.ai/api/search-image?query=diverse%20Black%20volunteers%20and%20community%20members%20joining%20hands%20together%20in%20circle%20showing%20unity%20teamwork%20and%20commitment%20to%20social%20change%20with%20inspiring%20uplifting%20atmosphere&width=1920&height=800&seq=involved-hero-1&orientation=landscape')`
+            backgroundImage: `url('https://images.pexels.com/photos/5710951/pexels-photo-5710951.jpeg?auto=compress&cs=tinysrgb&w=1600')`
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>
@@ -110,7 +110,7 @@ export default function GetInvolvedPage() {
               { icon: 'ri-book-open-line', title: 'Homework Tutor', desc: 'Help students with homework and academic support in various subjects', time: '2-3 hours/week' },
               { icon: 'ri-calendar-event-line', title: 'Event Coordinator', desc: 'Help plan and execute community events, workshops, and activities', time: 'Flexible, event-based' },
               { icon: 'ri-computer-line', title: 'Digital Media Assistant', desc: 'Support our digital media lab and help youth develop technology skills', time: '3-5 hours/week' },
-              { icon: 'ri-restaurant-line', title: 'Food Pantry Volunteer', desc: 'Assist with food distribution and nutrition program activities', time: '2-4 hours/week' },
+              { icon: 'ri-restaurant-line', title: 'Mission Pantry Volunteer', desc: 'Assist with food distribution and nutrition program activities', time: '2-4 hours/week' },
               { icon: 'ri-translate-2', title: 'Language Interpreter', desc: 'Provide translation services for newcomer families and programs', time: 'As needed' }
             ].map((opp, index) => (
               <div key={index} className="bg-cream dark:bg-darkmode-bg p-6 rounded-xl">
@@ -178,7 +178,7 @@ export default function GetInvolvedPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://readdy.ai/api/search-image?query=happy%20diverse%20youth%20and%20families%20benefiting%20from%20community%20programs%20showing%20gratitude%20hope%20and%20positive%20transformation%20with%20warm%20lighting%20and%20uplifting%20atmosphere&width=800&height=600&seq=involved-donate-1&orientation=landscape"
+                src="https://images.pexels.com/photos/6190866/pexels-photo-6190866.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="Donation Impact"
                 className="w-full h-full object-cover object-top"
               />

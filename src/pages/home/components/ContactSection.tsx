@@ -59,7 +59,7 @@ export default function ContactSection() {
 
         <div className="glass-card p-6 rounded-2xl">
           <img 
-            src="https://readdy.ai/api/search-image?query=Modern%20community%20center%20building%20exterior%20in%20Mississauga%20Ontario%2C%20welcoming%20entrance%20with%20accessible%20design%2C%20professional%20architecture%2C%20daytime%20photography%2C%20high%20quality&width=800&height=600&seq=yafoam-building&orientation=landscape"
+            src="https://images.pexels.com/photos/6189929/pexels-photo-6189929.jpeg?auto=compress&cs=tinysrgb&w=1600"
             alt="YAFOAM Community Center"
             className="w-full h-64 object-cover rounded-xl mb-4"
           />
