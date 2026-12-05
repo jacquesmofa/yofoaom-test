@@ -24,7 +24,7 @@ export default function ProgramsPage() {
       title: 'Youth Wellness Sessions',
       description: 'Mental health support, mindfulness practices, and wellness circles providing safe spaces for emotional growth.',
       icon: 'ri-heart-pulse-line',
-      image: 'https://images.pexels.com/photos/5711033/pexels-photo-5711033.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: 'https://images.pexels.com/photos/7579301/pexels-photo-7579301.jpeg?auto=compress&cs=tinysrgb&w=1600'
     }
   ];
 
@@ -33,13 +33,13 @@ export default function ProgramsPage() {
       title: 'Parent Support Group',
       description: 'Regular meetings providing parenting strategies, peer support, and resources for family challenges.',
       icon: 'ri-parent-line',
-      image: 'https://images.pexels.com/photos/5711177/pexels-photo-5711177.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: 'https://images.pexels.com/photos/7298844/pexels-photo-7298844.jpeg?auto=compress&cs=tinysrgb&w=1600'
     },
     {
       title: 'Family Counseling & Crisis Support',
       description: 'Professional counseling services for families facing challenges, conflicts, or crisis situations.',
       icon: 'ri-heart-line',
-      image: 'https://images.pexels.com/photos/5711382/pexels-photo-5711382.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: 'https://images.pexels.com/photos/7579310/pexels-photo-7579310.jpeg?auto=compress&cs=tinysrgb&w=1600'
     },
     {
       title: 'Newcomer Family Settlement Support',
@@ -88,7 +88,7 @@ export default function ProgramsPage() {
       title: 'Mission Spark Youth Initiative',
       description: 'Fostering wisdom, creativity, capacity, and knowledge to build resilience in youth.',
       fullDescription: 'Through innovative programs and mentorship, we empower youth to cultivate wisdom, embracing critical thinking and informed decision-making. Our commitment to nurturing creativity allows young minds to explore and express themselves freely, fostering innovation and self-discovery.',
-      image: 'https://images.pexels.com/photos/10506378/pexels-photo-10506378.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: 'https://images.pexels.com/photos/10699503/pexels-photo-10699503.jpeg?auto=compress&cs=tinysrgb&w=1600',
       icon: 'ri-lightbulb-flash-line',
     },
     {
@@ -97,7 +97,7 @@ export default function ProgramsPage() {
       subtitle: 'Nurturing Minds, Breaking Stigmas',
       description: 'Creating compassionate spaces for young individuals, fostering mental well-being and resilience.',
       fullDescription: 'Through awareness campaigns, educational programs, and stigma-breaking initiatives, we empower young minds to prioritize their mental health. We offer accessible and inclusive mental health services, including counseling, support groups, and innovative interventions.',
-      image: 'https://images.pexels.com/photos/5710951/pexels-photo-5710951.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: 'https://images.pexels.com/photos/40440481/pexels-photo-40440481.jpeg?auto=compress&cs=tinysrgb&w=1600',
       icon: 'ri-heart-pulse-line',
     },
     {
@@ -106,7 +106,7 @@ export default function ProgramsPage() {
       subtitle: 'Cultivating Healthy Habits for Life',
       description: 'Empowering young individuals with knowledge and practices for maintaining optimal personal hygiene.',
       fullDescription: 'Through educational programs, workshops, and community outreach, we raise awareness about the importance of personal hygiene among youth. We provide practical guidance on daily hygiene routines, emphasizing cleanliness in preventing illnesses.',
-      image: 'https://images.pexels.com/photos/20488467/pexels-photo-20488467.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: 'https://images.pexels.com/photos/5306434/pexels-photo-5306434.jpeg?auto=compress&cs=tinysrgb&w=1600',
       icon: 'ri-hand-sanitizer-line',
     },
     {
@@ -141,7 +141,7 @@ export default function ProgramsPage() {
       subtitle: 'Fostering Resilience, Inspiring Futures',
       description: 'Intensive support including case management, life skills training, educational support, and pathway planning.',
       icon: 'ri-user-heart-line',
-      image: 'https://images.pexels.com/photos/8550724/pexels-photo-8550724.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: 'https://images.pexels.com/photos/9518250/pexels-photo-9518250.jpeg?auto=compress&cs=tinysrgb&w=1600'
     },
     {
       title: 'Summer Horizons Youth Program',
@@ -155,7 +155,7 @@ export default function ProgramsPage() {
       subtitle: 'Nurturing Stronger Bonds, Resolving Challenges',
       description: 'Professional family counseling, conflict resolution, parenting support, and relationship strengthening.',
       icon: 'ri-parent-line',
-      image: 'https://images.pexels.com/photos/5711008/pexels-photo-5711008.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: 'https://images.pexels.com/photos/8914026/pexels-photo-8914026.jpeg?auto=compress&cs=tinysrgb&w=1600'
     },
     {
       title: 'Guiding Stars Mentorship Program',

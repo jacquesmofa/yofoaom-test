@@ -17,7 +17,7 @@ export default function GetInvolvedPage() {
         <div 
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://images.pexels.com/photos/5710951/pexels-photo-5710951.jpeg?auto=compress&cs=tinysrgb&w=1600')`
+            backgroundImage: `url('https://images.pexels.com/photos/40440481/pexels-photo-40440481.jpeg?auto=compress&cs=tinysrgb&w=1600')`
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>

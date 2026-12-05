@@ -36,7 +36,7 @@ export default function HeroSection() {
       {/* HD Image Background */}
       <div className="absolute inset-0 w-full h-full">
         <img
-          src="https://images.pexels.com/photos/5711008/pexels-photo-5711008.jpeg?auto=compress&cs=tinysrgb&w=1600"
+          src="https://images.pexels.com/photos/8914026/pexels-photo-8914026.jpeg?auto=compress&cs=tinysrgb&w=1600"
           alt="Diverse families and youth enjoying freedom in nature"
           className="w-full h-full object-cover object-top"
         />

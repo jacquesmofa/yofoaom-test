@@ -98,7 +98,7 @@ export default function FamilyServicesPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative h-80 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://images.pexels.com/photos/5711177/pexels-photo-5711177.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="https://images.pexels.com/photos/7298844/pexels-photo-7298844.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="Family Harmony Consultations"
                 className="w-full h-full object-cover object-top"
               />
@@ -180,7 +180,7 @@ export default function FamilyServicesPage() {
             </div>
             <div className="relative h-80 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://images.pexels.com/photos/8550724/pexels-photo-8550724.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="https://images.pexels.com/photos/9518250/pexels-photo-9518250.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="Guiding Stars Mentorship"
                 className="w-full h-full object-cover object-top"
               />

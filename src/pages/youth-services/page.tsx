@@ -11,9 +11,9 @@ export default function YouthServicesPage() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
   const galleryImages = [
-    'https://images.pexels.com/photos/10505795/pexels-photo-10505795.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/8107772/pexels-photo-8107772.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/5711033/pexels-photo-5711033.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/9432626/pexels-photo-9432626.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/9303529/pexels-photo-9303529.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/7579301/pexels-photo-7579301.jpeg?auto=compress&cs=tinysrgb&w=1600',
     'https://images.pexels.com/photos/9705878/pexels-photo-9705878.jpeg?auto=compress&cs=tinysrgb&w=1600',
     'https://images.pexels.com/photos/8033972/pexels-photo-8033972.jpeg?auto=compress&cs=tinysrgb&w=1600',
     'https://images.pexels.com/photos/6950752/pexels-photo-6950752.jpeg?auto=compress&cs=tinysrgb&w=1600'
@@ -101,7 +101,7 @@ export default function YouthServicesPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://images.pexels.com/photos/5711177/pexels-photo-5711177.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="https://images.pexels.com/photos/7298844/pexels-photo-7298844.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="Mental Health Support"
                 className="w-full h-full object-cover object-top"
               />
@@ -227,7 +227,7 @@ export default function YouthServicesPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://images.pexels.com/photos/5711382/pexels-photo-5711382.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="https://images.pexels.com/photos/7579310/pexels-photo-7579310.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="Youth Empowerment Circles"
                 className="w-full h-full object-cover object-top"
               />
