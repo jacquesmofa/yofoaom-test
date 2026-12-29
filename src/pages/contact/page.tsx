@@ -36,7 +36,7 @@ export default function ContactPage() {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://images.pexels.com/photos/9705878/pexels-photo-9705878.jpeg?auto=compress&cs=tinysrgb&w=1600')`,
+            backgroundImage: `url('/media/photos/stock-9705878.webp')`,
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>

@@ -10,7 +10,7 @@ export default function Header() {
   const [activeDropdown, setActiveDropdown] = useState<DropdownMenu | null>(null);
   const location = useLocation();
 
-  const LOGO_URL = 'https://i.imgur.com/sOJk3J7.png'; // 🟢 Your YAFOAM Logo
+  const LOGO_URL = '/media/photos/sojk3j7.webp'; // 🟢 Your YAFOAM Logo
 
   const toggleMobileMenu = () => {
     setMobileMenuOpen(!mobileMenuOpen);

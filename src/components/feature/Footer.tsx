@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
-  const LOGO_URL = 'https://i.imgur.com/sOJk3J7.png'; // 🟢 Your YAFOAM Logo
+  const LOGO_URL = '/media/photos/sojk3j7.webp'; // 🟢 Your YAFOAM Logo
 
   return (
     <footer className="bg-midnight dark:bg-darkmode-bg text-cream border-t border-white/10 py-10">

@@ -22,7 +22,7 @@ export default function CommunityPage() {
         <div 
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://images.pexels.com/photos/9705878/pexels-photo-9705878.jpeg?auto=compress&cs=tinysrgb&w=1600')`
+            backgroundImage: `url('/media/photos/stock-9705878.webp')`
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>
@@ -111,7 +111,7 @@ export default function CommunityPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://images.pexels.com/photos/9706154/pexels-photo-9706154.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="/media/photos/stock-9706154.webp"
                 alt="Community Safe Zones"
                 className="w-full h-full object-cover object-top"
               />
@@ -126,7 +126,7 @@ export default function CommunityPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://images.pexels.com/photos/6190866/pexels-photo-6190866.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="/media/photos/stock-6190866.webp"
                 alt="Volunteer Program"
                 className="w-full h-full object-cover object-top"
               />

@@ -67,7 +67,7 @@ export default function ProgramsSection() {
         <div className="relative bg-gradient-to-r from-midnight to-midnight/90 dark:from-darkmode-bg dark:to-darkmode-card rounded-2xl overflow-hidden shadow-xl">
           <div className="absolute inset-0 opacity-10">
             <img 
-              src="https://images.pexels.com/photos/9518255/pexels-photo-9518255.jpeg?auto=compress&cs=tinysrgb&w=1600"
+              src="/media/photos/stock-9518255.webp"
               alt="Mentorship"
               className="w-full h-full object-cover"
             />

@@ -59,7 +59,7 @@ export default function ContactSection() {
 
         <div className="glass-card p-6 rounded-2xl">
           <img 
-            src="https://images.pexels.com/photos/6189929/pexels-photo-6189929.jpeg?auto=compress&cs=tinysrgb&w=1600"
+            src="/media/photos/stock-6189929.webp"
             alt="YAFOAM Community Center"
             className="w-full h-64 object-cover rounded-xl mb-4"
           />

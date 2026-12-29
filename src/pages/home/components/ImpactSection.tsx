@@ -13,7 +13,7 @@ export default function ImpactSection() {
       <div className="grid md:grid-cols-2 gap-8 mb-10">
         <div className="relative rounded-2xl overflow-hidden h-96">
           <img 
-            src="https://images.pexels.com/photos/6190867/pexels-photo-6190867.jpeg?auto=compress&cs=tinysrgb&w=1600"
+            src="/media/photos/stock-6190867.webp"
             alt="Program graduates celebrating"
             className="w-full h-full object-cover"
           />
@@ -26,7 +26,7 @@ export default function ImpactSection() {
 
         <div className="relative rounded-2xl overflow-hidden h-96">
           <img 
-            src="https://images.pexels.com/photos/9706156/pexels-photo-9706156.jpeg?auto=compress&cs=tinysrgb&w=1600"
+            src="/media/photos/stock-9706156.webp"
             alt="Families receiving support"
             className="w-full h-full object-cover"
           />

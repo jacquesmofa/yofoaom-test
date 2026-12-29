@@ -24,7 +24,7 @@ export default function FamilyServicesPage() {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://images.pexels.com/photos/9705878/pexels-photo-9705878.jpeg?auto=compress&cs=tinysrgb&w=1600')`,
+            backgroundImage: `url('/media/photos/stock-9705878.webp')`,
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>
@@ -85,7 +85,7 @@ export default function FamilyServicesPage() {
             </div>
             <div className="relative h-80 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://images.pexels.com/photos/9706154/pexels-photo-9706154.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="/media/photos/stock-9706154.webp"
                 alt="FreshStart Newcomer Services"
                 className="w-full h-full object-cover object-top"
               />
@@ -98,7 +98,7 @@ export default function FamilyServicesPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative h-80 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://images.pexels.com/photos/7298844/pexels-photo-7298844.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="/media/photos/stock-7298844.webp"
                 alt="Family Harmony Consultations"
                 className="w-full h-full object-cover object-top"
               />
@@ -180,7 +180,7 @@ export default function FamilyServicesPage() {
             </div>
             <div className="relative h-80 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://images.pexels.com/photos/9518250/pexels-photo-9518250.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="/media/photos/stock-9518250.webp"
                 alt="Guiding Stars Mentorship"
                 className="w-full h-full object-cover object-top"
               />
@@ -193,7 +193,7 @@ export default function FamilyServicesPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative h-80 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://images.pexels.com/photos/4261994/pexels-photo-4261994.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="/media/photos/stock-4261994.webp"
                 alt="Mindful Nutrition Initiative"
                 className="w-full h-full object-cover object-top"
               />

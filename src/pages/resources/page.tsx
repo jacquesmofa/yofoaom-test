@@ -18,7 +18,7 @@ export default function ResourcesPage() {
         <div 
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://images.pexels.com/photos/9706154/pexels-photo-9706154.jpeg?auto=compress&cs=tinysrgb&w=1600')`
+            backgroundImage: `url('/media/photos/stock-9706154.webp')`
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>
@@ -58,7 +58,7 @@ export default function ResourcesPage() {
             <div className="bg-cream dark:bg-darkmode-bg p-8 rounded-2xl shadow-lux">
               <div className="relative h-48 rounded-xl overflow-hidden mb-6">
                 <img 
-                  src="https://images.pexels.com/photos/6860495/pexels-photo-6860495.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                  src="/media/photos/stock-6860495.webp"
                   alt="Success Story"
                   className="w-full h-full object-cover object-top"
                 />
@@ -75,7 +75,7 @@ export default function ResourcesPage() {
             <div className="bg-cream dark:bg-darkmode-bg p-8 rounded-2xl shadow-lux">
               <div className="relative h-48 rounded-xl overflow-hidden mb-6">
                 <img 
-                  src="https://images.pexels.com/photos/6190866/pexels-photo-6190866.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                  src="/media/photos/stock-6190866.webp"
                   alt="Success Story"
                   className="w-full h-full object-cover object-top"
                 />
@@ -92,7 +92,7 @@ export default function ResourcesPage() {
             <div className="bg-cream dark:bg-darkmode-bg p-8 rounded-2xl shadow-lux">
               <div className="relative h-48 rounded-xl overflow-hidden mb-6">
                 <img 
-                  src="https://images.pexels.com/photos/36788989/pexels-photo-36788989.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                  src="/media/photos/stock-36788989.webp"
                   alt="Success Story"
                   className="w-full h-full object-cover object-top"
                 />
@@ -109,7 +109,7 @@ export default function ResourcesPage() {
             <div className="bg-cream dark:bg-darkmode-bg p-8 rounded-2xl shadow-lux">
               <div className="relative h-48 rounded-xl overflow-hidden mb-6">
                 <img 
-                  src="https://images.pexels.com/photos/4933841/pexels-photo-4933841.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                  src="/media/photos/stock-4933841.webp"
                   alt="Success Story"
                   className="w-full h-full object-cover object-top"
                 />

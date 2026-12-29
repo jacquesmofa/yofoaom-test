@@ -11,12 +11,12 @@ export default function YouthServicesPage() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
   const galleryImages = [
-    'https://images.pexels.com/photos/9432626/pexels-photo-9432626.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/9303529/pexels-photo-9303529.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/7579301/pexels-photo-7579301.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/9705878/pexels-photo-9705878.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/8033972/pexels-photo-8033972.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/6950752/pexels-photo-6950752.jpeg?auto=compress&cs=tinysrgb&w=1600'
+    '/media/photos/stock-9432626.webp',
+    '/media/photos/stock-9303529.webp',
+    '/media/photos/stock-7579301.webp',
+    '/media/photos/stock-9705878.webp',
+    '/media/photos/stock-8033972.webp',
+    '/media/photos/stock-6950752.webp'
   ];
 
   const openLightbox = (index: number) => {
@@ -43,7 +43,7 @@ export default function YouthServicesPage() {
         <div 
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://images.pexels.com/photos/9706154/pexels-photo-9706154.jpeg?auto=compress&cs=tinysrgb&w=1600')`
+            backgroundImage: `url('/media/photos/stock-9706154.webp')`
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>
@@ -101,7 +101,7 @@ export default function YouthServicesPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://images.pexels.com/photos/7298844/pexels-photo-7298844.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="/media/photos/stock-7298844.webp"
                 alt="Mental Health Support"
                 className="w-full h-full object-cover object-top"
               />
@@ -116,7 +116,7 @@ export default function YouthServicesPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://images.pexels.com/photos/9518021/pexels-photo-9518021.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="/media/photos/stock-9518021.webp"
                 alt="At-Risk Youth Support"
                 className="w-full h-full object-cover object-top"
               />
@@ -227,7 +227,7 @@ export default function YouthServicesPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://images.pexels.com/photos/7579310/pexels-photo-7579310.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="/media/photos/stock-7579310.webp"
                 alt="Youth Empowerment Circles"
                 className="w-full h-full object-cover object-top"
               />

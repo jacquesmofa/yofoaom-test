@@ -13,7 +13,7 @@ export default function AboutPage() {
         <div 
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://images.pexels.com/photos/6189929/pexels-photo-6189929.jpeg?auto=compress&cs=tinysrgb&w=1600')`
+            backgroundImage: `url('/media/photos/stock-6189929.webp')`
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>
@@ -53,7 +53,7 @@ export default function AboutPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://images.pexels.com/photos/9518015/pexels-photo-9518015.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="/media/photos/stock-9518015.webp"
                 alt="YAFOAM Mission"
                 className="w-full h-full object-cover object-top"
               />
@@ -202,7 +202,7 @@ export default function AboutPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://images.pexels.com/photos/6190867/pexels-photo-6190867.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="/media/photos/stock-6190867.webp"
                 alt="Racial Equity"
                 className="w-full h-full object-cover object-top"
               />
@@ -292,7 +292,7 @@ export default function AboutPage() {
               </div>
               <div className="relative h-80 rounded-xl overflow-hidden">
                 <img 
-                  src="https://images.pexels.com/photos/9706156/pexels-photo-9706156.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                  src="/media/photos/stock-9706156.webp"
                   alt="Strategic Partnerships"
                   className="w-full h-full object-cover object-top"
                 />
@@ -314,21 +314,16 @@ export default function AboutPage() {
 
           <div className="grid md:grid-cols-4 gap-8">
             {[
-              { name: 'ED ---', role: 'Executive Director', image: 'professional Black woman executive director in business attire smiling confidently in modern office' },
-              { name: 'PD ---', role: 'Program Director', image: 'professional Black man program director in casual business attire with warm smile in community center' },
-              { name: 'COL----', role: 'Community Outreach Lead', image: 'professional woman of color community outreach coordinator with friendly expression in outdoor setting' },
-              { name: 'YSM----', role: 'Youth Services Manager', image: 'professional Asian man youth services manager with approachable demeanor in educational environment' }
+              { role: 'Executive Director', icon: 'ri-user-star-line' },
+              { role: 'Program Director', icon: 'ri-calendar-check-line' },
+              { role: 'Community Outreach Lead', icon: 'ri-community-line' },
+              { role: 'Youth Services Manager', icon: 'ri-graduation-cap-line' }
             ].map((member, index) => (
               <div key={index} className="text-center">
-                <div className="relative w-48 h-48 mx-auto mb-4 rounded-full overflow-hidden shadow-lux">
-                  <img 
-                    src={`https://readdy.ai/api/search-image?query=$%7Bmember.image%7D&width=400&height=400&seq=leader-${index + 1}&orientation=squarish`}
-                    alt={member.name}
-                    className="w-full h-full object-cover object-top"
-                  />
+                <div className="mx-auto mb-4 grid h-32 w-32 place-items-center rounded-full bg-midnight text-cream shadow-lux dark:bg-peach dark:text-midnight">
+                  <i className={`${member.icon} text-5xl`} aria-hidden="true"></i>
                 </div>
-                <h3 className="text-xl font-bold text-midnight dark:text-peach mb-2">{member.name}</h3>
-                <p className="text-gray-600 dark:text-cream/80">{member.role}</p>
+                <h3 className="text-xl font-bold text-midnight dark:text-peach">{member.role}</h3>
               </div>
             ))}
           </div>

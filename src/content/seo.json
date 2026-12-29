@@ -4,7 +4,7 @@
     "name": "YAFOAM - Youth & Families on a Mission",
     "url": "https://youthandfamilyonamission.com",
     "locale": "en_CA",
-    "image": "https://res.cloudinary.com/hxhakwbe/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/v1794428480/WhatsApp_Image_2026-11-08_at_18.45.56_7_gp9bdg.jpg",
+    "image": "/media/share/whatsapp-image-2026-11-08-at-18-45-56-7-gp9bdg-1200x630.jpg",
     "imageAlt": "Families and volunteers at the YAFOAM community food pantry"
   },
   "pages": [
@@ -32,7 +32,7 @@
       "path": "/family-services",
       "title": "Family Services & Newcomer Support | YAFOAM",
       "description": "Strengthening family bonds and helping newcomers settle: language support, cultural orientation, employment assistance and community connections.",
-      "image": "https://res.cloudinary.com/hxhakwbe/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/v1794428488/WhatsApp_Image_2026-11-08_at_18.45.58_2_cbv9y8.jpg",
+      "image": "/media/share/whatsapp-image-2026-11-08-at-18-45-58-2-cbv9y8-1200x630.jpg",
       "imageAlt": "Fresh produce ready for families at the YAFOAM food pantry"
     },
     {
@@ -44,7 +44,7 @@
       "path": "/get-involved",
       "title": "Get Involved: Volunteer, Donate, Partner | YAFOAM",
       "description": "Make a difference in the lives of youth and families in your community. Volunteer, donate or partner with Youth & Families on a Mission.",
-      "image": "https://res.cloudinary.com/hxhakwbe/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/v1794428478/WhatsApp_Image_2026-11-08_at_18.45.56_5_wv646u.jpg",
+      "image": "/media/share/whatsapp-image-2026-11-08-at-18-45-56-5-wv646u-1200x630.jpg",
       "imageAlt": "Volunteers preparing food at the YAFOAM community pantry"
     },
     {
@@ -56,7 +56,7 @@
       "path": "/gallery",
       "title": "Gallery: Moments from Our Community | YAFOAM",
       "description": "Real photos from YAFOAM's community food pantry and events: families, volunteers and fresh food shared with neighbours in need.",
-      "image": "https://res.cloudinary.com/hxhakwbe/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/v1794428480/WhatsApp_Image_2026-11-08_at_18.45.56_7_gp9bdg.jpg",
+      "image": "/media/share/whatsapp-image-2026-11-08-at-18-45-56-7-gp9bdg-1200x630.jpg",
       "imageAlt": "Families and volunteers at the YAFOAM community food pantry"
     },
     {

@@ -17,7 +17,7 @@ export default function GetInvolvedPage() {
         <div 
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://images.pexels.com/photos/40440481/pexels-photo-40440481.jpeg?auto=compress&cs=tinysrgb&w=1600')`
+            backgroundImage: `url('/media/photos/stock-40440481.webp')`
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>
@@ -178,7 +178,7 @@ export default function GetInvolvedPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-lux">
               <img 
-                src="https://images.pexels.com/photos/6190866/pexels-photo-6190866.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="/media/photos/stock-6190866.webp"
                 alt="Donation Impact"
                 className="w-full h-full object-cover object-top"
               />

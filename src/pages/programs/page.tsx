@@ -12,19 +12,19 @@ export default function ProgramsPage() {
       title: 'Leadership Labs',
       description: 'Intensive leadership development program equipping youth with critical thinking, public speaking, and project management skills.',
       icon: 'ri-lightbulb-flash-line',
-      image: 'https://images.pexels.com/photos/13908963/pexels-photo-13908963.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: '/media/photos/stock-13908963.webp'
     },
     {
       title: 'Skills Training & Creativity Club',
       description: 'Hands-on workshops in digital media, arts, music production, coding, and creative expression.',
       icon: 'ri-palette-line',
-      image: 'https://images.pexels.com/photos/9433170/pexels-photo-9433170.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: '/media/photos/stock-9433170.webp'
     },
     {
       title: 'Youth Wellness Sessions',
       description: 'Mental health support, mindfulness practices, and wellness circles providing safe spaces for emotional growth.',
       icon: 'ri-heart-pulse-line',
-      image: 'https://images.pexels.com/photos/7579301/pexels-photo-7579301.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: '/media/photos/stock-7579301.webp'
     }
   ];
 
@@ -33,19 +33,19 @@ export default function ProgramsPage() {
       title: 'Parent Support Group',
       description: 'Regular meetings providing parenting strategies, peer support, and resources for family challenges.',
       icon: 'ri-parent-line',
-      image: 'https://images.pexels.com/photos/7298844/pexels-photo-7298844.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: '/media/photos/stock-7298844.webp'
     },
     {
       title: 'Family Counseling & Crisis Support',
       description: 'Professional counseling services for families facing challenges, conflicts, or crisis situations.',
       icon: 'ri-heart-line',
-      image: 'https://images.pexels.com/photos/7579310/pexels-photo-7579310.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: '/media/photos/stock-7579310.webp'
     },
     {
       title: 'Newcomer Family Settlement Support',
       description: 'Comprehensive support for immigrant families including language assistance, housing, employment, and cultural integration.',
       icon: 'ri-global-line',
-      image: 'https://images.pexels.com/photos/4933830/pexels-photo-4933830.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: '/media/photos/stock-4933830.webp'
     }
   ];
 
@@ -54,31 +54,31 @@ export default function ProgramsPage() {
       title: 'HerMission',
       description: 'Women\u2019s empowerment and enterprise: confidence, career and small-business skills, women in tech, and a circle of support.',
       icon: 'ri-women-line',
-      image: 'https://images.pexels.com/photos/6189929/pexels-photo-6189929.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: '/media/photos/stock-6189929.webp'
     },
     {
       title: 'Generations on a Mission',
       description: 'Seniors and youth together: tech help, stories, shared meals and friendship that bridge the generations.',
       icon: 'ri-group-line',
-      image: 'https://images.pexels.com/photos/9706156/pexels-photo-9706156.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: '/media/photos/stock-9706156.webp'
     },
     {
       title: 'Volunteer Programs',
       description: 'Diverse volunteer opportunities including mentorship, tutoring, event support, and community outreach.',
       icon: 'ri-hand-heart-line',
-      image: 'https://images.pexels.com/photos/9518021/pexels-photo-9518021.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: '/media/photos/stock-9518021.webp'
     },
     {
       title: 'Mission Mosaic Nights',
       description: 'Cultural celebrations, music and food nights that honour every culture in our community and strengthen neighbourly bonds.',
       icon: 'ri-calendar-event-line',
-      image: 'https://images.pexels.com/photos/6189929/pexels-photo-6189929.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: '/media/photos/stock-6189929.webp'
     },
     {
       title: 'Faith & Mentorship Platform',
       description: 'Connecting youth with mentors through faith-based and secular mentorship programs.',
       icon: 'ri-user-heart-line',
-      image: 'https://images.pexels.com/photos/9518255/pexels-photo-9518255.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: '/media/photos/stock-9518255.webp'
     }
   ];
 
@@ -88,7 +88,7 @@ export default function ProgramsPage() {
       title: 'Mission Spark Youth Initiative',
       description: 'Fostering wisdom, creativity, capacity, and knowledge to build resilience in youth.',
       fullDescription: 'Through innovative programs and mentorship, we empower youth to cultivate wisdom, embracing critical thinking and informed decision-making. Our commitment to nurturing creativity allows young minds to explore and express themselves freely, fostering innovation and self-discovery.',
-      image: 'https://images.pexels.com/photos/10699503/pexels-photo-10699503.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-10699503.webp',
       icon: 'ri-lightbulb-flash-line',
     },
     {
@@ -97,7 +97,7 @@ export default function ProgramsPage() {
       subtitle: 'Nurturing Minds, Breaking Stigmas',
       description: 'Creating compassionate spaces for young individuals, fostering mental well-being and resilience.',
       fullDescription: 'Through awareness campaigns, educational programs, and stigma-breaking initiatives, we empower young minds to prioritize their mental health. We offer accessible and inclusive mental health services, including counseling, support groups, and innovative interventions.',
-      image: 'https://images.pexels.com/photos/40440481/pexels-photo-40440481.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-40440481.webp',
       icon: 'ri-heart-pulse-line',
     },
     {
@@ -106,7 +106,7 @@ export default function ProgramsPage() {
       subtitle: 'Cultivating Healthy Habits for Life',
       description: 'Empowering young individuals with knowledge and practices for maintaining optimal personal hygiene.',
       fullDescription: 'Through educational programs, workshops, and community outreach, we raise awareness about the importance of personal hygiene among youth. We provide practical guidance on daily hygiene routines, emphasizing cleanliness in preventing illnesses.',
-      image: 'https://images.pexels.com/photos/5306434/pexels-photo-5306434.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-5306434.webp',
       icon: 'ri-hand-sanitizer-line',
     },
     {
@@ -115,7 +115,7 @@ export default function ProgramsPage() {
       subtitle: 'Breaking the Cycle, Building a Safer Future',
       description: 'Addressing root causes of gun and gang violence while fostering community resilience.',
       fullDescription: 'Through targeted educational programs, mentorship initiatives, and community outreach, we interrupt the cycle of violence by equipping youth with essential life skills, conflict resolution techniques, and opportunities for personal growth.',
-      image: 'https://images.pexels.com/photos/9518015/pexels-photo-9518015.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-9518015.webp',
       icon: 'ri-shield-check-line',
     },
     {
@@ -124,7 +124,7 @@ export default function ProgramsPage() {
       subtitle: 'Empowering Newcomers, Fostering Inclusive Communities',
       description: 'Supporting newcomers in their journey towards successful settlement and integration.',
       fullDescription: 'Through culturally sensitive programs, language assistance, and community engagement, we create an inclusive environment that welcomes newcomers. We facilitate practical guidance on essential services, housing, education, and employment.',
-      image: 'https://images.pexels.com/photos/6190867/pexels-photo-6190867.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-6190867.webp',
       icon: 'ri-global-line',
     },
     {
@@ -133,7 +133,7 @@ export default function ProgramsPage() {
       subtitle: 'Nourishing Minds for Optimal Brain Health',
       description: 'Promoting healthy food choices that support optimal brain health and cognitive function.',
       fullDescription: 'Through educational campaigns, workshops, and community partnerships, we raise awareness about nutrition\'s impact on brain function. Our food pantry is open to support you and your family with nutritious food options.',
-      image: 'https://images.pexels.com/photos/4262011/pexels-photo-4262011.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-4262011.webp',
       icon: 'ri-restaurant-line',
     },
     {
@@ -141,28 +141,28 @@ export default function ProgramsPage() {
       subtitle: 'Fostering Resilience, Inspiring Futures',
       description: 'Intensive support including case management, life skills training, educational support, and pathway planning.',
       icon: 'ri-user-heart-line',
-      image: 'https://images.pexels.com/photos/9518250/pexels-photo-9518250.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: '/media/photos/stock-9518250.webp'
     },
     {
       title: 'Summer Horizons Youth Program',
       subtitle: 'Empowering Through Camp and Job Experiences',
       description: 'Flagship summer program combining recreational activities, skill development, employment opportunities, and leadership training.',
       icon: 'ri-sun-line',
-      image: 'https://images.pexels.com/photos/8034588/pexels-photo-8034588.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: '/media/photos/stock-8034588.webp'
     },
     {
       title: 'Family Harmony Consultation Services',
       subtitle: 'Nurturing Stronger Bonds, Resolving Challenges',
       description: 'Professional family counseling, conflict resolution, parenting support, and relationship strengthening.',
       icon: 'ri-parent-line',
-      image: 'https://images.pexels.com/photos/8914026/pexels-photo-8914026.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: '/media/photos/stock-8914026.webp'
     },
     {
       title: 'Guiding Stars Mentorship Program',
       subtitle: 'Illuminating Paths through Sibling Tutoring',
       description: 'Big brother/sister mentorship connecting youth with positive role models for academic and personal growth.',
       icon: 'ri-star-line',
-      image: 'https://images.pexels.com/photos/9518025/pexels-photo-9518025.jpeg?auto=compress&cs=tinysrgb&w=1600'
+      image: '/media/photos/stock-9518025.webp'
     }
   ];
 
@@ -173,7 +173,7 @@ export default function ProgramsPage() {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://images.pexels.com/photos/9706156/pexels-photo-9706156.jpeg?auto=compress&cs=tinysrgb&w=1600')`,
+            backgroundImage: `url('/media/photos/stock-9706156.webp')`,
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/10 via-midnight/5 to-midnight/10 dark:from-black/20 dark:via-black/10 dark:to-black/20"></div>
