@@ -20,7 +20,7 @@ const fund = [
 const receive = [
   'Regular updates on families served and food distributed',
   'Photos, video and stories from the pantry floor',
-  'Financial reporting and receipts on request',
+  'Financial reporting on request',
   'Recognition at events and on our channels',
 ];
 

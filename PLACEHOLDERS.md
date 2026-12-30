@@ -11,7 +11,7 @@
 - Home page testimonials (Maria S., the Al-Hassan Family, "Anonymous Youth") were taken off the live site: no sign they came from real participants. The unused component was deleted on 18 Nov 2026; add testimonials back only with real, permitted quotes.
 
 ## Removed 18 Nov 2026 (invented or unconfirmed)
-- "Registered Canadian charity (Registration #123456789RR0001)" on the Resources page, and the badges "CRA Registered Charity", "Annual Financial Audits", "100% Transparent Operations": the number is a template placeholder. If YAFOAM is a registered charity, send the real 15-character number (format 123456789RR0001) and it can go back in the footer.
+- "Registered Canadian charity (Registration #123456789RR0001)" on the Resources page, and the badges "CRA Registered Charity", "Annual Financial Audits", "100% Transparent Operations": the number is a template placeholder. YAFOAM is not a registered charity (confirmed 30 Dec 2026).
 - "Accredited by Trust Council" in the footer of every page.
 - The Readdy chat widget ("Chat with YAFOAM") on every page.
 - Nine unused template files (strategy with "50% government grants, 30% corporate, 20% donors", a legal section with the fake number, invented leadership, testimonials, events and services sections). Not shown on the site; deleted so they cannot come back by accident.
@@ -25,5 +25,5 @@
 - 56 AI placeholder pictures replaced with free Pexels photos in North American settings. ❓ Still AI: the leadership portraits on About (`member.image`): send real photos.
 - (30 Dec 2026) Removed on the owner's instruction: the invented leadership section (About, menu, footer) and the invented partner list on Community (City of Brampton, Peel District School Board, William Osler, United Way, YMCA, Sheridan College). Add real leaders and partners once confirmed in writing.
 - (30 Dec 2026) Forms fixed: the contact form showed "sent" without sending anything, the donation form pointed to an unfinished address, the three Get Support forms and the newsletter did nothing. They now open the visitor's email app with the message ready for youthandfamilyonamission@gmail.com. To send without the email app, the client needs a free Web3Forms key made with that address.
-- (30 Dec 2026) Footer: "registered Canadian Charity" removed until the real registration number is received.
+- (30 Dec 2026) YAFOAM is NOT a registered charity (confirmed by the owner). Never write "registered charity", "charitable", "tax receipt" or "tax-deductible" on this site.
 - (30 Dec 2026) Removed, template filler: six "upcoming" events dated 2024 (Community page), two success stories with invented people (Aisha; the Johnson family) and twelve Download buttons with no file behind them (Resources page). Send real events, permitted stories and PDF files to bring these sections back.
