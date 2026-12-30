@@ -1,8 +1,7 @@
 import { useState } from 'react';
 
-// 🛑 IMPORTANT: REPLACE 'YOUR_FORMSPREE_ID' with the unique ID you get from Formspree.
-// The data will be emailed to youthandfamilyonamission@gmail.com
-const FORMSPREE_ENDPOINT = 'https://formspree.io/f/YOUR_FORMSPREE_ID'; 
+import EmailNote from './EmailNote';
+import { openEmail } from '../../lib/mail';
 
 interface DonateModalProps {
   onClose: () => void;
@@ -20,72 +19,29 @@ export default function DonateModal({ onClose }: DonateModalProps) {
   const [donorEmail, setDonorEmail] = useState(''); // Donor's email
   const [phone, setPhone] = useState(''); // Optional phone
 
-  // UI/Status state
-  const [submissionStatus, setSubmissionStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
+  const [opened, setOpened] = useState(false);
 
   const presetAmounts = ['25', '50', '100', '250', '500'];
 
   // Determine the final amount selected
   const selectedAmount = amount === 'custom' ? customAmount : amount;
 
-  const resetForm = () => {
-    setAmount('50');
-    setCustomAmount('');
-    setFrequency('one-time');
-    setFirstName('');
-    setLastName('');
-    setDonorEmail('');
-    setPhone('');
-    setSubmissionStatus('idle');
-  }
-
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmissionStatus('loading');
-
-    const finalAmount = amount === 'custom' ? customAmount : amount;
-
-    // Collect all data to send to Formspree
-    const donationData = {
-      'Frequency': frequency,
-      'Amount (CAD)': finalAmount,
-      'First Name': firstName,
-      'Last Name': lastName,
-      'Donor Email': donorEmail,
-      'Phone': phone || 'N/A',
-      'Message': `Donor made an inquiry for a ${frequency} donation of $${finalAmount}. Please reach out to ${donorEmail} to finalize payment.`,
-    };
-
-    try {
-      const response = await fetch(FORMSPREE_ENDPOINT, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(donationData),
-      });
-
-      if (response.ok) {
-        setSubmissionStatus('success');
-        
-        // Close modal and reset form after a short delay so the user sees the success message
-        setTimeout(() => {
-            onClose();
-            resetForm();
-        }, 3000); 
-      } else {
-        setSubmissionStatus('error');
-      }
-    } catch (error) {
-      console.error('Submission Error:', error);
-      setSubmissionStatus('error');
-    }
+    openEmail(`Donation inquiry: $${selectedAmount} ${frequency}`, [
+      ['Frequency', frequency],
+      ['Amount (CAD)', selectedAmount],
+      ['Name', `${firstName} ${lastName}`],
+      ['Email', donorEmail],
+      ['Phone', phone],
+    ]);
+    setOpened(true);
   };
 
   return (
     <div 
       className="fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4"
-      onClick={submissionStatus !== 'loading' ? onClose : undefined} // Don't allow closing while loading
+      onClick={onClose}
     >
       <div 
         className="bg-white dark:bg-darkmode-card rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto"
@@ -97,26 +53,11 @@ export default function DonateModal({ onClose }: DonateModalProps) {
             onClick={onClose}
             className="w-10 h-10 flex items-center justify-center hover:bg-gray-100 dark:hover:bg-gray-800 rounded-full transition cursor-pointer"
             aria-label="Close modal"
-            disabled={submissionStatus === 'loading'}
           >
             <i className="ri-close-line text-2xl text-midnight dark:text-cream"></i>
           </button>
         </div>
 
-        {/* 1. SUCCESS STATE */}
-        {submissionStatus === 'success' ? (
-          <div className="p-12 text-center">
-            <div className="w-20 h-20 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center mx-auto mb-6">
-              <i className="ri-check-line text-4xl text-green-600 dark:text-green-400"></i>
-            </div>
-            <h3 className="text-2xl font-bold text-midnight dark:text-peach mb-2">Thank You!</h3>
-            <p className="text-gray-700 dark:text-cream/90">
-                We have received your donation inquiry for **${selectedAmount} {frequency}**. 
-                We will contact you shortly at **{donorEmail}** to finalize the donation process.
-            </p>
-          </div>
-        ) : (
-          /* 2. FORM STATE */
           <form onSubmit={handleSubmit} className="p-6">
             
             {/* Frequency Selection */}
@@ -131,7 +72,6 @@ export default function DonateModal({ onClose }: DonateModalProps) {
                       ? 'bg-peach text-midnight'
                       : 'bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-cream/70 hover:bg-gray-200 dark:hover:bg-gray-700'
                   }`}
-                  disabled={submissionStatus === 'loading'}
                 >
                   One-Time
                 </button>
@@ -143,7 +83,6 @@ export default function DonateModal({ onClose }: DonateModalProps) {
                       ? 'bg-peach text-midnight'
                       : 'bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-cream/70 hover:bg-gray-200 dark:hover:bg-gray-700'
                   }`}
-                  disabled={submissionStatus === 'loading'}
                 >
                   Monthly
                 </button>
@@ -167,7 +106,6 @@ export default function DonateModal({ onClose }: DonateModalProps) {
                         ? 'bg-peach text-midnight'
                         : 'bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-cream/70 hover:bg-gray-200 dark:hover:bg-gray-700'
                     }`}
-                    disabled={submissionStatus === 'loading'}
                   >
                     ${preset}
                   </button>
@@ -180,7 +118,6 @@ export default function DonateModal({ onClose }: DonateModalProps) {
                       ? 'bg-peach text-midnight'
                       : 'bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-cream/70 hover:bg-gray-200 dark:hover:bg-gray-700'
                   }`}
-                  disabled={submissionStatus === 'loading'}
                 >
                   Custom
                 </button>
@@ -197,7 +134,6 @@ export default function DonateModal({ onClose }: DonateModalProps) {
                     placeholder="Enter amount"
                     className="w-full pl-8 pr-4 py-3 border border-gray-300 dark:border-gray-600 rounded-xl bg-white dark:bg-darkmode-bg text-midnight dark:text-cream text-sm focus:outline-none focus:ring-2 focus:ring-peach"
                     required
-                    disabled={submissionStatus === 'loading'}
                   />
                 </div>
               )}
@@ -225,7 +161,6 @@ export default function DonateModal({ onClose }: DonateModalProps) {
                     value={firstName}
                     onChange={(e) => setFirstName(e.target.value)}
                     className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-xl bg-white dark:bg-darkmode-bg text-midnight dark:text-cream text-sm focus:outline-none focus:ring-2 focus:ring-peach"
-                    disabled={submissionStatus === 'loading'}
                   />
                 </div>
                 <div>
@@ -236,7 +171,6 @@ export default function DonateModal({ onClose }: DonateModalProps) {
                     value={lastName}
                     onChange={(e) => setLastName(e.target.value)}
                     className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-xl bg-white dark:bg-darkmode-bg text-midnight dark:text-cream text-sm focus:outline-none focus:ring-2 focus:ring-peach"
-                    disabled={submissionStatus === 'loading'}
                   />
                 </div>
               </div>
@@ -249,7 +183,6 @@ export default function DonateModal({ onClose }: DonateModalProps) {
                   value={donorEmail}
                   onChange={(e) => setDonorEmail(e.target.value)}
                   className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-xl bg-white dark:bg-darkmode-bg text-midnight dark:text-cream text-sm focus:outline-none focus:ring-2 focus:ring-peach"
-                  disabled={submissionStatus === 'loading'}
                 />
               </div>
 
@@ -260,37 +193,19 @@ export default function DonateModal({ onClose }: DonateModalProps) {
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-xl bg-white dark:bg-darkmode-bg text-midnight dark:text-cream text-sm focus:outline-none focus:ring-2 focus:ring-peach"
-                  disabled={submissionStatus === 'loading'}
                 />
               </div>
             </div>
 
-            {/* Submit Button */}
-            <button
-              type="submit"
-              disabled={submissionStatus === 'loading'}
-              className={`w-full py-4 rounded-xl font-bold transition cursor-pointer whitespace-nowrap text-lg 
-                ${submissionStatus === 'loading' 
-                    ? 'bg-gray-400 text-midnight cursor-not-allowed' 
-                    : 'bg-peach text-midnight hover:bg-gold'}`}
-            >
-              {submissionStatus === 'loading'
-                ? 'Sending Inquiry...'
-                : `Send Inquiry for $${selectedAmount} ${frequency === 'monthly' ? '/ Month' : ''}`}
+            <button type="submit" className="w-full py-4 rounded-xl font-bold transition cursor-pointer text-lg bg-peach text-midnight hover:bg-gold">
+              Send Inquiry for ${selectedAmount} {frequency === 'monthly' ? '/ month' : ''}
             </button>
-            
-            {/* Error Message */}
-            {submissionStatus === 'error' && (
-                <p className="text-sm text-red-500 text-center mt-4">
-                    There was an issue sending your inquiry. Please ensure you've filled out all required fields and try again.
-                </p>
-            )}
+            {opened && <div className="mt-4"><EmailNote /></div>}
 
             <p className="text-xs text-gray-500 dark:text-cream/50 text-center mt-4">
-              Your information is secure. We will only use this information to follow up on your donation.
+              We only use this information to follow up on your donation.
             </p>
           </form>
-        )}
       </div>
     </div>
   );

@@ -302,34 +302,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Leadership Team */}
-      <section id="leadership" className="py-20 bg-white dark:bg-darkmode-card">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-4xl font-display font-bold text-center text-midnight dark:text-peach mb-4">
-            Our Leadership Team
-          </h2>
-          <p className="text-center text-gray-600 dark:text-cream/80 mb-12">
-            Dedicated professionals committed to making a difference
-          </p>
-
-          <div className="grid md:grid-cols-4 gap-8">
-            {[
-              { role: 'Executive Director', icon: 'ri-user-star-line' },
-              { role: 'Program Director', icon: 'ri-calendar-check-line' },
-              { role: 'Community Outreach Lead', icon: 'ri-community-line' },
-              { role: 'Youth Services Manager', icon: 'ri-graduation-cap-line' }
-            ].map((member, index) => (
-              <div key={index} className="text-center">
-                <div className="mx-auto mb-4 grid h-32 w-32 place-items-center rounded-full bg-midnight text-cream shadow-lux dark:bg-peach dark:text-midnight">
-                  <i className={`${member.icon} text-5xl`} aria-hidden="true"></i>
-                </div>
-                <h3 className="text-xl font-bold text-midnight dark:text-peach">{member.role}</h3>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Commitment Statement */}
       <section className="py-20 bg-midnight dark:bg-darkmode-bg text-cream">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">

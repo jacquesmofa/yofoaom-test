@@ -1,37 +1,16 @@
 import { useState } from 'react';
 import Layout from '../../components/base/Layout';
+import EmailNote from '../../components/feature/EmailNote';
+import { openEmail, readForm } from '../../lib/mail';
 
 export default function GetSupportPage() {
-  const [appointmentForm, setAppointmentForm] = useState({
-    name: '',
-    email: '',
-    phone: '',
-    serviceType: '',
-    preferredDate: '',
-    preferredTime: '',
-    message: ''
-  });
+  const [opened, setOpened] = useState('');
 
-  const [familySupportForm, setFamilySupportForm] = useState({
-    familyName: '',
-    email: '',
-    phone: '',
-    numberOfChildren: '',
-    supportNeeded: '',
-    urgency: '',
-    details: ''
-  });
-
-  const [youthIntakeForm, setYouthIntakeForm] = useState({
-    youthName: '',
-    age: '',
-    guardianName: '',
-    guardianEmail: '',
-    guardianPhone: '',
-    programInterest: '',
-    schoolName: '',
-    additionalInfo: ''
-  });
+  const send = (subject: string) => (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    openEmail(subject, readForm(e.currentTarget));
+    setOpened(subject);
+  };
 
   return (
     <Layout>
@@ -101,7 +80,7 @@ export default function GetSupportPage() {
           </div>
 
           <div className="bg-white dark:bg-darkmode-card p-8 rounded-2xl shadow-lux">
-            <form className="space-y-6">
+            <form onSubmit={send('Appointment request')} className="space-y-6">
               <div className="grid md:grid-cols-2 gap-6">
                 <div>
                   <label className="block text-sm font-semibold mb-2 text-midnight dark:text-white">Full Name *</label>
@@ -184,8 +163,9 @@ export default function GetSupportPage() {
               </div>
 
               <button type="submit" className="w-full btn-primary whitespace-nowrap">
-                Book Appointment <i className="ri-calendar-check-line ml-2"></i>
+                Request an Appointment <i className="ri-calendar-check-line ml-2"></i>
               </button>
+              {opened === 'Appointment request' && <EmailNote />}
             </form>
           </div>
         </div>
@@ -205,7 +185,7 @@ export default function GetSupportPage() {
           </div>
 
           <div className="bg-cream dark:bg-darkmode-bg p-8 rounded-2xl shadow-lux">
-            <form className="space-y-6">
+            <form onSubmit={send('Family support request')} className="space-y-6">
               <div className="grid md:grid-cols-2 gap-6">
                 <div>
                   <label className="block text-sm font-semibold mb-2 text-midnight dark:text-white">Family Name *</label>
@@ -294,6 +274,7 @@ export default function GetSupportPage() {
               <button type="submit" className="w-full btn-primary whitespace-nowrap">
                 Submit Request <i className="ri-send-plane-fill ml-2"></i>
               </button>
+              {opened === 'Family support request' && <EmailNote />}
             </form>
           </div>
         </div>
@@ -313,7 +294,7 @@ export default function GetSupportPage() {
           </div>
 
           <div className="bg-white dark:bg-darkmode-card p-8 rounded-2xl shadow-lux">
-            <form className="space-y-6">
+            <form onSubmit={send('Youth intake request')} className="space-y-6">
               <div className="grid md:grid-cols-2 gap-6">
                 <div>
                   <label className="block text-sm font-semibold mb-2 text-midnight dark:text-white">Youth's Full Name *</label>
@@ -408,6 +389,7 @@ export default function GetSupportPage() {
               <button type="submit" className="w-full btn-primary whitespace-nowrap">
                 Submit Youth Intake <i className="ri-user-add-line ml-2"></i>
               </button>
+              {opened === 'Youth intake request' && <EmailNote />}
             </form>
           </div>
         </div>

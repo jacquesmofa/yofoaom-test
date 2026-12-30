@@ -1,3 +1,5 @@
+import EmailNote from '../../components/feature/EmailNote';
+import { openEmail, readForm } from '../../lib/mail';
 import { useState } from 'react';
 import Layout from '../../components/base/Layout';
 
@@ -9,20 +11,12 @@ export default function ContactPage() {
     subject: '',
     message: '',
   });
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [submitStatus, setSubmitStatus] = useState<'idle' | 'success' | 'error'>('idle');
+  const [opened, setOpened] = useState(false);
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setIsSubmitting(true);
-    setSubmitStatus('idle');
-
-    // Simulate form submission
-    setTimeout(() => {
-      setIsSubmitting(false);
-      setSubmitStatus('success');
-      setFormData({ name: '', email: '', phone: '', subject: '', message: '' });
-    }, 1500);
+    openEmail(`Website message from ${formData.name}`, readForm(e.currentTarget));
+    setOpened(true);
   };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
@@ -213,17 +207,12 @@ export default function ContactPage() {
 
                 <button
                   type="submit"
-                  disabled={isSubmitting}
                   className="w-full btn-primary disabled:opacity-50 disabled:cursor-not-allowed whitespace-nowrap"
                 >
-                  {isSubmitting ? 'Sending...' : 'Send Message'} <i className="ri-send-plane-fill ml-2"></i>
+                  Send Message <i className="ri-send-plane-fill ml-2"></i>
                 </button>
 
-                {submitStatus === 'success' && (
-                  <div className="p-3 bg-green-100 dark:bg-green-900/30 text-green-800 dark:text-green-200 rounded-xl text-sm">
-                    Thank you! Your message has been sent successfully.
-                  </div>
-                )}
+                {opened && <EmailNote />}
               </form>
             </div>
 

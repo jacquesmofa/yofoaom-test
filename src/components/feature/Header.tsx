@@ -46,7 +46,6 @@ export default function Header() {
       { to: '/about', label: 'Our Mission' },
       { to: '/about#history', label: 'Our Story' },
       { to: '/about#values', label: 'Vision & Core Values' },
-      { to: '/about#leadership', label: 'Leadership Team' },
     ] },
     { title: 'Programs', links: [
       { to: '/programs', label: 'All Programs' },
@@ -60,7 +59,6 @@ export default function Header() {
     ] },
     { title: 'Resources', links: [
       { to: '/gallery', label: 'Gallery' },
-      { to: '/resources#media', label: 'Success Stories' },
       { to: '/resources#faq', label: 'Workshops & FAQ' },
       { to: '/resources#privacy', label: 'Policies' },
     ] },
@@ -118,7 +116,6 @@ export default function Header() {
                   <Link to="/about#values" className="block px-4 py-2.5 hover:bg-peach/50 transition cursor-pointer text-sm">Our Vision</Link>
                   <Link to="/about#history" className="block px-4 py-2.5 hover:bg-peach/50 transition cursor-pointer text-sm">Our Story</Link>
                   <Link to="/about#values" className="block px-4 py-2.5 hover:bg-peach/50 transition cursor-pointer text-sm">Core Values</Link>
-                  <Link to="/about#leadership" className="block px-4 py-2.5 hover:bg-peach/50 transition cursor-pointer text-sm">Leadership Team</Link>
                 </div>
               )}
             </div>
@@ -186,7 +183,6 @@ export default function Header() {
               {activeDropdown === 'resources' && (
                 <div className="absolute top-full left-0 mt-2 w-56 bg-cream dark:bg-darkmode-bg border border-midnight/10 dark:border-white/10 rounded-xl shadow-lg overflow-hidden z-50">
                   <Link to="/gallery" className="block px-4 py-2.5 hover:bg-peach/50 transition cursor-pointer text-sm">Gallery</Link>
-                  <Link to="/resources#media" className="block px-4 py-2.5 hover:bg-peach/50 transition cursor-pointer text-sm">Success Stories</Link>
                   <Link to="/resources#faq" className="block px-4 py-2.5 hover:bg-peach/50 transition cursor-pointer text-sm">Workshops</Link>
                   <Link to="/resources#privacy" className="block px-4 py-2.5 hover:bg-peach/50 transition cursor-pointer text-sm">Policies</Link>
                 </div>

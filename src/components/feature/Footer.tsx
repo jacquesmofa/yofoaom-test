@@ -1,3 +1,4 @@
+import { openEmail } from '../../lib/mail';
 import React from 'react';
 import { Link } from 'react-router-dom';
 
@@ -13,11 +14,10 @@ export default function Footer() {
           <div>
             <h4 className="font-bold text-base mb-3 text-peach">About YAFOAM</h4>
             <p className="text-xs opacity-80 mb-3">
-              We empower youth and support families through localized programs, mentorship and holistic supports. We are a registered Canadian Charity.
+              We empower youth and support families through localized programs, mentorship and holistic supports.
             </p>
             <Link to="/about" className="text-xs hover:underline block mb-2 cursor-pointer">Our Story &amp; History</Link>
             <Link to="/about#values" className="text-xs hover:underline block mb-2 cursor-pointer">Mission &amp; Values</Link>
-            <Link to="/about#leadership" className="text-xs hover:underline block mb-2 cursor-pointer">Leadership &amp; Board</Link>
             <button
               onClick={() => {
                 const modal = document.getElementById('volunteer-modal');
@@ -46,7 +46,6 @@ export default function Footer() {
             <Link to="/youth-services#mental-health" className="text-xs hover:underline block mb-2 cursor-pointer">Mental Health Hub</Link>
             <Link to="/youth-services#at-risk" className="text-xs hover:underline block mb-2 cursor-pointer">At-Risk Support</Link>
             <Link to="/youth-services#wellness" className="text-xs hover:underline block mb-2 cursor-pointer">Wellness Circles</Link>
-            <Link to="/community#events" className="text-xs hover:underline block mb-2 cursor-pointer">Youth Events</Link>
           </div>
 
           {/* Family & Community */}
@@ -55,15 +54,14 @@ export default function Footer() {
             <Link to="/family-services" className="text-xs hover:underline block mb-2 cursor-pointer">FreshStart Newcomer Services</Link>
             <Link to="/family-services#harmony" className="text-xs hover:underline block mb-2 cursor-pointer">Family Harmony Consultations</Link>
             <Link to="/family-services#parenting" className="text-xs hover:underline block mb-2 cursor-pointer">Parenting Groups</Link>
-            <Link to="/community" className="text-xs hover:underline block mb-2 cursor-pointer">Community Partners</Link>
+            <Link to="/community" className="text-xs hover:underline block mb-2 cursor-pointer">Community Engagement</Link>
             <Link to="/family-services#nutrition" className="text-xs hover:underline block mb-2 cursor-pointer">Food Pantry &amp; Nutrition</Link>
           </div>
 
           {/* Resources & Legal */}
           <div>
             <h4 className="font-bold text-base mb-3 text-peach">Resources &amp; Legal</h4>
-            <Link to="/resources" className="text-xs hover:underline block mb-2 cursor-pointer">Guides &amp; Forms</Link>
-            <Link to="/resources#media" className="text-xs hover:underline block mb-2 cursor-pointer">Media &amp; Press Kit</Link>
+            <Link to="/gallery" className="text-xs hover:underline block mb-2 cursor-pointer">Gallery</Link>
             <Link to="/resources#privacy" className="text-xs hover:underline block mb-2 cursor-pointer">Privacy Policy</Link>
             <Link to="/resources#terms" className="text-xs hover:underline block mb-2 cursor-pointer">Terms &amp; Conditions</Link>
             <Link to="/resources#faq" className="text-xs hover:underline block mb-2 cursor-pointer">FAQ &amp; Help Center</Link>
@@ -99,9 +97,11 @@ export default function Footer() {
 
             <div>
               <h5 className="text-xs font-semibold mb-2 text-peach">Newsletter Signup</h5>
-              <form onSubmit={(e) => { e.preventDefault(); alert('Subscribed! Thank you.'); }}>
+              <form onSubmit={(e) => { e.preventDefault(); openEmail('Newsletter signup', [['Please add this address to the YAFOAM newsletter', new FormData(e.currentTarget).get('email') as string]]); }}>
                 <input
                   type="email"
+                  name="email"
+                  aria-label="Email address"
                   placeholder="Email address"
                   required
                   className="p-2 rounded-lg w-full mb-2 text-midnight text-xs focus:ring-2 focus:ring-peach focus:border-peach" // Added focus styles
